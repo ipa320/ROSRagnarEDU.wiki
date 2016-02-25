@@ -1,4 +1,4 @@
-#Welcome to the ROSRagnarEDU wiki!
+#Welcome to the ROSRagnar wiki!
 
 here you will find information on how to setup, connect and operate the robot.
 
