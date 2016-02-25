@@ -1,0 +1,1 @@
+Further documentation can be found [here](http://docs.blueworkforce.com/ragnar-exp/configuration)
