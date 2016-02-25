@@ -25,7 +25,7 @@ network.ip_gateway                           10.0.1.1       # the gateway addres
 
 ## network connections
 
- ### directly to the computer
+### directly to the computer
  1. make sure to adjust the connection (ip, gateway and netmask) to the appropriate values
 
  
